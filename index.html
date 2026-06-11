@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple News Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily News</h1>
+      <p>Browse the latest headlines from a free news API.</p>
+    </header>
+
+    <div class="categories">
+      <button class="category-button active" data-category="all">All</button>
+      <button class="category-button" data-category="technology">Technology</button>
+      <button class="category-button" data-category="science">Science</button>
+      <button class="category-button" data-category="business">Business</button>
+      <button class="category-button" data-category="sports">Sports</button>
+    </div>
+
+    <main id="articles"></main>
+
+    <footer>
+      <p>Powered by Hacker News Algolia API. No API key required.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
